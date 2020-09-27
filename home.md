@@ -1,3 +1,3 @@
-Welcome to the turgon wiki!
+This wiki keeps development information.
 
 [Events](events)
